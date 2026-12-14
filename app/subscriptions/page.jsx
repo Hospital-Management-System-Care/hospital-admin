@@ -12,6 +12,7 @@ const TABS = [
   { key: "all", label: "All applied users" },
   { key: "pending", label: "Queue" },
   { key: "approved", label: "Approved" },
+  { key: "rejected", label: "Rejected" },
 ];
 
 const TYPE_FILTERS = [
