@@ -140,7 +140,7 @@ export default function RefundRequestsList() {
 
       <div className="mb-4 flex items-center justify-between gap-3">
         <p className="text-sm text-slate-600">
-          Policy: full refund within 3 days of the paid period starting, 50% within 7 days, none after.
+          Policy: full refund within 3 days of the paid period starting, 50% within 7 days, none after 8 days.
           The API calculates every amount.
         </p>
         <button onClick={() => { clearAdminToken(); setSignedIn(false); }} className="text-sm font-semibold text-teal-700 hover:underline">Sign out</button>
